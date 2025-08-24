@@ -19,7 +19,7 @@ export function Salary(){
 
     return(
        <div>
-
+        <h1>Salary Checker</h1>
         <form onSubmit={handleSubmit} >
             <input type="number" value={initialSalary} onChange={(e)=> updatedSalary(e.target.value)} />
              <button type="submit" className="btn btn-primary mx-2">Check</button>
